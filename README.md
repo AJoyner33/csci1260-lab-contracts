@@ -1,6 +1,6 @@
 # CSCI 1260 Lab: Built-In Interfaces
 
-**Name:** (your name)
+**Name:** Andrew Joyner
 **Section:** 002
 **Track:** A, The Shop (River City Supply), continuing the Shop lab from the inheritance assignment
 **Language:** C#
