@@ -19,4 +19,4 @@ Record 5 has the same key as record 1 but a different measurement, and this lab 
 
 ## What I did not finish
 
-(Write "Nothing" if the console output matches the expected output.)
+Nothing
